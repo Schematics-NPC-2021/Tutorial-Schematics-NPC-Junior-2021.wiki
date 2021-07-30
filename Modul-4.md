@@ -2,7 +2,7 @@
 
 Graf adalah sekumpulan _vertex/node_ yang dihubungkan oleh nol atau lebih _edge_.
 
-![Graph](img/graph.png)
+![Graph](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/graph.png)
 
 ## Terminologi
 
@@ -82,7 +82,7 @@ Dalam beberapa kasus, kita tidak memerlukan suatu struktur data khusus untuk men
 
 2 Bentuk umum dari implicit graph yaitu :
 
-![Implcit Graph](img/ImplicitGraph.PNG)
+![Implcit Graph](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/ImplicitGraph.PNG)
 
 1. Graf dengan edge yang implisit  
 Contoh 1:  
@@ -159,7 +159,7 @@ void bfs(int startNode)
 
 Trivia question : pada DFS, kita melakukan penandaan pada node sebelum mengiterasi isi dari adjacency list, sedangkan pada BFS, kita melakukan penandaan di dalam iterasi. Apakah timing penempatan tanda ini berpengaruh pada algoritma-algoritma tersebut? Jika iya, apa pengaruhnya?  
 
-![Graph](img/graph.png)
+![Graph](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/graph.png)
 
 Jika kita melakukan BFS pada graf tersebut dari vertex 1, maka vertex-vertex tiap layer adalah:  
 
@@ -176,19 +176,19 @@ Perhatikan bahwa jumlah layer adalah jumlah dari edge minimal yang harus dilewat
 
 BFS adalah algoritma *traversing* di mana Anda harus mulai traverse dari node yang dipilih (sumber atau node mulai) dan melintasi graph secara melebar hingga menjelajahi node tetangga (node yang langsung terhubung ke node sumber), kemudian bergerak menuju node tetangga di layer berikutnya. BFS menggunakan queue dalam penggunaannya. Dengan BFS, kita dapat memiliki banyak kegunaan seperti kita dapat melakukan pencarian maupun mencari shortest path dari suatu graph.
 
-![](img/m5-0.png)
+![](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-0.png)
 
 - ## Pseudocode
 
-![](img/m5-2.png)
+![](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-2.png)
 
 - ## Ilustrasi
 
-![](img/m5-3.png)
-![](img/m5-4.png)
-![](img/m5-5.png)
-![](img/m5-6.png)
-![](img/m5-7.png)
+![](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-3.png)
+![](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-4.png)
+![](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-5.png)
+![](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-6.png)
+![](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-7.png)
 
 - ## Implementasi BFS
 
@@ -241,23 +241,23 @@ BFS adalah algoritma *traversing* di mana Anda harus mulai traverse dari node ya
 
 Algoritma DFS adalah algoritma rekursif yang menggunakan gagasan backtracking. Di sini, kata backtrack berarti bahwa ketika Anda bergerak maju dan tidak ada lagi node di sepanjang jalur saat ini, maka Anda akan  bergerak mundur di jalur yang sama untuk menemukan node untuk dilintasi. Semua node akan dikunjungi di jalur saat ini sampai semua node yang belum dikunjungi telah dilalui setelah jalur berikutnya akan dipilih. DFS menggunakan stack / rekursif dalam penggunaannya.
 
-![](img/m5-1.png)
+![](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-1.png)
 
 - ## Pseudocode
 
-![](img/m5-8.png)
+![](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-8.png)
 
 - ## Ilustrasi
 
 <img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-9.png" width="350">
-<img src="img/m5-10.png" width="350">
-<img src="img/m5-11.png" width="350">
-<img src="img/m5-12.png" width="350">
-<img src="img/m5-13.png" width="350">
-<img src="img/m5-14.png" width="350">
-<img src="img/m5-15.png" width="350">
-<img src="img/m5-16.png" width="350">
-<img src="img/m5-17.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-10.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-11.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-12.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-13.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-14.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-15.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-16.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-17.png" width="350">
 
 - ## Implementasi BFS
 
@@ -304,7 +304,7 @@ Misalkan terdapat sebuah graph G yang merupakan undirected weighted graph, maka 
 
 **Minimum Spanning Tree merupakan Spanning Tree yang memiliki cost paling minimum di antara semua Spanning Tree.** Cost yang dimaksud adalah jumlah weight dari semua edge yang ada pada tree tersebut. Memungkinkan untuk terdapat lebih dari 1 Minimum Spanning Tree.
 
-<img src="img/m5-18.jpg" width="500">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-18.jpg" width="500">
 
 Terdapat 2 implementasi yang terkenal untuk mengimplementasikan Minimum Spanning Tree, yaitu *Kruskal’s Algorithm* dan *Prim’s Algorithm*. Namun yang akan kita bahas saat ini adalah *Kruskal’s Algorithm*.
 
@@ -319,23 +319,23 @@ Pada Algoritma Kruskal, untuk mendapatkan Minimum Spanning Tree, berikut merupak
 
 - ## Contoh:
 
-<img src="img/m5-19.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-19.png" width="350">
 MST = 0
-<img src="img/m5-20.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-20.png" width="350">
 MST = 1
-<img src="img/m5-21.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-21.png" width="350">
 MST = 3
-<img src="img/m5-22.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-22.png" width="350">
 MST = 5
-<img src="img/m5-23.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-23.png" width="350">
 MST = 9
-<img src="img/m5-24.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-24.png" width="350">
 MST = 13
-<img src="img/m5-25.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-25.png" width="350">
 MST = 20
-<img src="img/m5-26.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-26.png" width="350">
 MST = 28
-<img src="img/m5-27.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-27.png" width="350">
 MST = 37
 
 ***
@@ -398,27 +398,27 @@ Algoritma Dijkstra sendiri mempunyai banyak variasi, tapi yang paling umum adala
 - ### Contoh:
 Cari shortest path dari vertex A ke semua vertex lainnya.
 
-<img src="img/m5-28.png" width="350">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-28.png" width="350">
 
 ***
 
 Inisial:\
-<img src="img/m5-29.png" width="550">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-29.png" width="550">
 
 Step 1:\
-<img src="img/m5-30.png" width="550">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-30.png" width="550">
 
 Step 2:\
-<img src="img/m5-31.png" width="550">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-31.png" width="550">
 
 Step 3:\
-<img src="img/m5-32.png" width="550">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-32.png" width="550">
 
 Step 4:\
-<img src="img/m5-33.png" width="550">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-33.png" width="550">
 
 Step 5:\
-<img src="img/m5-34.png" width="550">
+<img src="https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/m5-34.png" width="550">
 
 - ### Implementasi Djikstra:
 
