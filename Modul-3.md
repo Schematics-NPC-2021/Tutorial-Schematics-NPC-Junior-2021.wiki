@@ -2,7 +2,7 @@
 
 Setelah satu tahun belajar C, sekarang kita akan mempelajari C++.
 
-![C++](img/c++.png)
+![C++](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/c++.png)
 
 C++ merupakan bahasa pemrograman yang dikembangkan dari bahasa C.
 
