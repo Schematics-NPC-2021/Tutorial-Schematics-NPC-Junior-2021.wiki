@@ -53,8 +53,7 @@
     + [If-Else if](#percabangan-if-elseif)
     + [Switch-Case](#percabangan-switch-case)
     + [Operator Kondisional ( ? : )](#operator-kondisional--)
-- [Soal Latihan](#soal-latihan)
-
+- [Latihan Soal](#Latihan-Soal)
 
 # IDE (Integrated Development Environment)
 
@@ -1176,91 +1175,6 @@ int main()
 }
 ```
 
-# Soal Latihan
-
-## Soal 1
-
-Buatlah program yang dapat menentukan apakah suatu input bilangan dari 0 sampai 999 merupakan bilangan Armstrong.
-
-**Sample Input 1**
-```
-153
-```
-**Sample Output 1**
-```
-Merupakan Bilangan Armstrong
-```
-
-**Sample Input 2**
-```
-25
-```
-**Sample Output 2**
-```
-Bukan Merupakan Bilangan Armstrong
-```
-
-Catatan:
-153 merupakan bilangan armstrong karena 153 = 1^3 + 5^3 + 3^3
-
-## Soal 2
-
-Buatlah program yang hanya menerima inputan 0 sampai 999 dan mengeluarkan hasil berupa kalimat terbilang dari angka yang dimasukan.
-
-**Sample Input 1**
-```
-1
-```
-**Sample Output 1**
-```
-Satu
-```
-
-**Sample Input 2**
-```
-11
-```
-**Sample Output 2**
-```
-Sebelas
-```
-
-**Sample Input 3**
-```
-979
-```
-**Sample Output 3**
-```
-Sembilan ratus tujuh puluh sembilan
-```
-
-## Soal 3
-
-A, B, C, D, E, F, G merupakan input sinyal untuk sebuah digit dari 0 sampai 9 seperti berikut.
-
-![seven-segment](https://www.realdigital.org/img/83efb712b75cf12d4a31f4ed93b7b16c.svg)
-
-Buatlah program yang menerima input I1, I2, I3, I4 dan keluarkan output berupa nilai dari ketujuh input sinyal (1 menyala, 0 mati).
-(Input I1, I2, I3, I4 bertindak sebagai notasi biner. Contoh 1 0 0 0 bernilai 8)
-
-**Sample Input 1**
-```
-0 0 0 0
-```
-**Sample Output 1**
-```
-1 1 1 1 1 1 0
-```
-
-**Sample Input 2**
-```
-1 0 1 1
-```
-**Sample Output 2**
-```
-0 0 0 0 0 0 0
-```
-
 # Perulangan
 
 Perulangan atau _looping_ memungkinkan kita untuk mengeksekusi potongan kode berulang-ulang hingga mencapai suatu kondisi. Ada 3 jenis perulangan dalam bahasa C, yaitu `while`, `do - while`, dan `for`.
@@ -1815,120 +1729,44 @@ int main () {
 ```
 
 # Latihan Soal
+## Area 51
+| Time Limit | Memory Limit |
+|---|:---|
+| 1 seconds	| 64 MB |
 
-### Soal 1
+Mahasiswa TC dikenal dengan mahasiswa yang memiliki logika yang liar. Seringkali mahasiswa TC dapat mengerjakan soal - soal logika yang oleh orang lain dikatakan "gajelas" namun di tangan anak TC berakhir menjadi gampang. Karena hal tersebut, suatu hari Arif diminta tolong oleh temannya dari jurusan lain untuk membantu mengerjakan soal interview kerjanya.
 
-Buat program yang mencetak kata `Ganjil` untuk bilangan ganjil, dan kata `Genap` untuk bilangan genap dari sebuah input.
+Soal tersebut adalah sebagai berikut:
 
-**Sample Input**
+"Terdapat sebuah deret sebagai berikut:
 
+`1, 4, 5, 16, 17, 20, 21, 64, dst`
+
+Tebaklah bilangan ke N pada deret tersebut"
+
+Arif pun tertarik dengan soal tersebut apalagi temannya menjanjikan sesuatu hal yang Arif inginkan sejak dulu, yaitu Jalan - jalan ke area 51. Arif pun mengiyakan permintaan temannya. Arif pun mulai mengerjakan soal tersebut, dalam waktu 1 hari Arif dapat menemukan pola sebagai berikut.
+
+"Deret tersebut memiliki bentuk lain:
+
+`1, 4, (1+4), 16, (1+16), (4+16), (1+4+16),  dst"`
+
+Namun disaat yang bersamaan, Arif terlalu sibuk untuk melanjutkan mengerjakan hal tersebut. Ia kemudian meminta tolong anda sebagai teman baiknya untuk membuatkan program yang dapat menyelesaikan persoalan tersebut. Bantulah Arif untuk dapat Jalan - jalan ke Area 51.
+
+#### Input Format
+Input berupa sebuah bilangan yang menyatakan nilai dari N.
+
+#### Output Format
+Output sebuah bilangan N diakhiri dengan enter ("\n").
+
+#### Sample Input
+```c
+7
 ```
-1
-```
-
-**Sample Output**
-
-```
-Ganjil
-```
-
-### Soal 2
-
-Buat program untuk mencetak asterisk, `*`, untuk bilangan genap, dan bilangan aslinya untuk bilangan ganjil, dari n buah bilangan mulai 1 s.d n.
-
-**Sample Input**
-
-```
-6
-```
-
-**Sample Output**
-
-```
-1 * 3 * 5 *
-```
-    
-### Soal 3
-
-Buat program untuk mencetak asterisk, `*`, untuk bilangan prima, dan angka asli untuk bilangan non-prima dari n buah bilangan mulai 2 s.d n.
-
-**Sample Input**
-
-```
-10
+#### Sample Output
+```c
+21
 ```
 
-**Sample Output**
+#### Constraints
+1 ≤ N ≤ 4294967296
 
-```
-* * 4 * 6 * 8 9 10
-```
-
-### Soal 4
-
-Buatlah program untuk mencetak N buah angka yang diinput secara terbalik. Input baris pertama adalah N yang merupakan banyaknya angka yang akan diinput. Baris berikutnya terdapat N buah angka (dipisahkan spasi).
-
-**Sample Input**
-
-```
-5
-1 4 3 2 9
-```
-
-**Sample Output**
-
-```
-9
-2
-3
-4
-1
-```
-
-### Soal 5
-
-Buatlah sebuah program untuk menghitung jumlah huruf vokal yang terdapat pada sebuah string S. Panjang string S tidak melebihi 100 karakter dan terdiri dari huruf lowercase, uppercase dan spasi.
-
-**Sample Input**
-
-```
-Dasar Pemograman Keren
-```
-
-**Sample Output**
-
-```
-A/a : 4
-I/i : 0
-U/u : 0
-E/e : 3
-O/o : 1
-```
-
-### Soal 6
-
-Diberikan sebuah nama variabel dalam bentuk **snake_case**. Buatlah program untuk mengubah nama variabel tersebut menjadi bentuk **camelCase**. Nama variabel hanya terdiri dari huruf lowercase, uppercase, dan simbol underscore.
-
-**Sample Input 1**
-
-```
-skor_pemain
-```
-
-**Sample Output 1**
-
-```
-skorPemain
-```
-
-**Sample Input 2**
-
-```
-VariabEl_Satu
-```
-
-**Sample Output 2**
-
-```
-variabelSatu
-```
