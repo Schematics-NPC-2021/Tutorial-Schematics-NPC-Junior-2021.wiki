@@ -1,6 +1,6 @@
 # Melangkah menuju C++
 
-Setelah satu tahun belajar C, sekarang kita akan mempelajari C++.
+Setelah belajar C, sekarang kita akan mempelajari C++.
 
 ![C++](https://raw.githubusercontent.com/wiki/AlproITS/StrukturData/img/c++.png)
 
