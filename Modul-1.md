@@ -1,44 +1,29 @@
 ## Daftar Isi
-
 - [IDE (Integrated Development Environment)](#ide-intregated-development-environment)
-
 - [Pengenalan Bahasa C](#pengenalan-bahasa-c)
-
     + [Statement](#statement)
     + [Program "Hello, world."](#program-hello-world)
     + [Struktur Program](#struktur-program)
     + [Komentar](#komentar)
-
 - [Keyword dan Identifier](#keyword-dan-identifier)
-
     + [Keyword](#keyword)
     + [Identifier](#identifier)
-
 - [Variabel](#variabel)
-
     + [Pengenalan Variabel](#pengenalan-variabel)
     + [Deklarasi dan Definisi Variabel](#deklarasi-dan-definisi-variabel)
     + [Pengisian Nilai Variabel](#pengisian-nilai-variabel)
     + [Inisialisasi Variabel](#inisialisasi-variabel)
-
 - [Konstanta dan Literal](#konstanta-dan-literal)
-
     + [Konstanta dan Literal](#konstanta-dan-literal-1)
     + [Mendefinisikan Konstanta](#mendefinisikan-konstanta)
-
 - [Tipe Data Dasar](#tipe-data-dasar)
-
     + [Tipe Bilangan Bulat (integer)](#tipe-bilangan-bulat-integer)
     + [Tipe Bilangan Real (floating)](#tipe-bilangan-real-floating)
     + [Tipe Karakter](#tipe-karakter)
-
 - [Input dan Output Dasar](#input-dan-output-dasar)
-
     + [Output Dasar](#output-dasar)
     + [Input Dasar](#input-dasar)
-
 - [Operator](#operator)
-
     + [Operator Assignment](#operator-assignment)
     + [Operator Aritmatika](#operator-aritmatika)
     + [Operator Increment dan Decrement](#operator-increment-dan-decrement)
@@ -47,6 +32,29 @@
     + [Operator Bitwise](#operator-bitwise)
     + [Operator Gabungan](#operator-gabungan)
     + [Operator Lain](#operator-lain)
+- [Perulangan](#perulangan)
+    + [Perulangan While](#perulangan-while)
+    + [Perulangan Do-While](#perulangan-do-while)
+    + [Perulangan For](#perulangan-for)
+    + [Perulangan Bersarang](#perulanganpercabangan-bersarang-nested)
+- [Break dan Continue](#break-dan-continue)
+- [Infinite Loop](#infinite-loop)
+- [Array](#array)
+    + [Pengenalan, Deklarasi, Inisialisasi Array](#pengenalan-array)
+    + [Mengakses Array](#mengakses-array)
+    + [Dimensi Array](#dimensi-array)
+- [String](#string)
+    + [Pengenalan dan Representasi String](#pengenalan-string)
+    + [Fungsi-Fungsi String](#fungsi-fungsi-string)
+- [Control Flow](#control-flow)
+- [Percabangan](#percabangan)
+    + [If](#percabangan-if)
+    + [If-Else](#percabangan-if-else)
+    + [If-Else if](#percabangan-if-elseif)
+    + [Switch-Case](#percabangan-switch-case)
+    + [Operator Kondisional ( ? : )](#operator-kondisional--)
+- [Soal Latihan](#soal-latihan)
+
 
 # IDE (Integrated Development Environment)
 
@@ -280,14 +288,14 @@ Berikut adalah jenis-jenis literal dalam bahasa C.
 | Bilangan bulat            | `10, 0, -1 dll.`              | int           |
 | Bilangan real (floating)  | `202.15, 33.24, -12.45 dll.`  | double        |
 | Karakter                  | `‘A’, ‘1’, ‘#’`               | char          |
-| String                    | `“Hai”`                       | const char[4] |
+| String                    | `"Hai"`                       | const char[4] |
 
 ### Bilangan Bulat
 
 Terdapat tiga cara untuk menuliskan literal bilangan bulat. Yakni menggunakan basis 10 (desimal), basis 8 (oktal) dan basis 16 (heksadesimal).
 + **Desimal** - ditulis seperti bilangan pada umumnya. Contohnya `100, -22`.
-+ **Oktal** - diawali dengan angka “0”, kemudian diikuti bilangan oktal. Contohnya `077, 033`.
-+ **Heksadesimal** - diawali dengan “0x”, kemudian diikuti bilangan heksadesimal. Contohnya `0x7f, 0x521`.
++ **Oktal** - diawali dengan angka "0", kemudian diikuti bilangan oktal. Contohnya `077, 033`.
++ **Heksadesimal** - diawali dengan "0x", kemudian diikuti bilangan heksadesimal. Contohnya `0x7f, 0x521`.
 
 ### Bilangan Real (floating)
 
@@ -937,17 +945,6 @@ _Operator lain yang belum ter-cover pada modul ini akan dibahas pada modul-modul
 
 [< Kembali ke Daftar Isi](#daftar-isi)
 
-## Daftar Isi
-
-- [Control Flow](#control-flow)
-- [Percabangan](#percabangan)
-    + [If](#percabangan-if)
-    + [If-Else](#percabangan-if-else)
-    + [If-Else if](#percabangan-if-elseif)
-    + [Switch-Case](#percabangan-switch-case)
-    + [Operator Kondisional ( ? : )](#operator-kondisional--)
-- [Soal Latihan](#soal-latihan)
-
 # Control Flow
 Control Flow adalah cara kita mengatur jalan penyataan, instruksi, dan pemanggilan fungsi  suatu program. Tanpa control flow, program kita hanya bergerak dari atas ke bawah saja (**sequential**). Control flow bahasa C ada 2, yaitu percabangan (**selection**) dan perulangan (**repetition**). Di Modul ini, kita akan memfokuskan pembahasan di percabangan terlebih dahulu.
 
@@ -1263,22 +1260,6 @@ Buatlah program yang menerima input I1, I2, I3, I4 dan keluarkan output berupa n
 ```
 0 0 0 0 0 0 0
 ```
-
-## Daftar Isi
-- [Perulangan](#perulangan)
-    + [Perulangan While](#perulangan-while)
-    + [Perulangan Do-While](#perulangan-do-while)
-    + [Perulangan For](#perulangan-for)
-    + [Perulangan Bersarang](#perulanganpercabangan-bersarang-nested)
-- [Break dan Continue](#break-dan-continue)
-- [Infinite Loop](#infinite-loop)
-- [Array](#array)
-    + [Pengenalan, Deklarasi, Inisialisasi Array](#pengenalan-array)
-    + [Mengakses Array](#mengakses-array)
-    + [Dimensi Array](#dimensi-array)
-- [String](#string)
-    + [Pengenalan dan Representasi String](#pengenalan-string)
-    + [Fungsi-Fungsi String](#fungsi-fungsi-string)
 
 # Perulangan
 
